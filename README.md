@@ -34,16 +34,16 @@ To run the included example on Windows, from this directory
 .\.venv\Scripts\python.exe scripts/produce.py --story examples/coastal-story.json --output outputs/coast-film
 ```
 
-On Unix use `.venv/bin/python`. Use a new or empty output directory. A full run produces `final.mp4`, `captions.srt`, narration, the story and timing metadata. Default delivery is 1080 � 1920 at 24 fps, composited at 720 � 1280 and upscaled. Rendering speed depends on the machine.
+On Unix use `.venv/bin/python`. Use a new or empty output directory. A full run produces `final.mp4`, `captions.srt`, narration, the story and timing metadata. Default delivery is 1080 × 1920 at 24 fps, composited at 720 × 1280 and upscaled. Rendering speed depends on the machine.
 
 ## What's included
 
-- `SKILL.md` and `references/animation-standard.md` � direction, acting, contact, camera and review standards.
-- `setup.py` and `requirements.txt` � isolated installation, asset extraction, Blender detection and optional portable download.
-- `scripts/produce.py` � scene-based renderer, Edge speech, word-timed captions, original synthesized score and FFmpeg assembly.
-- `scripts/blender_set.py` � editable procedural Blender environments.
-- `examples/`, `references/story-format.md` and bundled illustrated plates � starting points for new stories.
-- `reference/call-from-home/` � the detailed, story-specific painted-rig V6 reference source, timeline, artwork and finished audio mix. It demonstrates advanced pose warping, facial acting, contact, staging and sound. It is a fixed story and requires new artwork, landmarks and timing for a different story.
+- `SKILL.md` and `references/animation-standard.md` — direction, acting, contact, camera and review standards.
+- `setup.py` and `requirements.txt` — isolated installation, asset extraction, Blender detection and optional portable download.
+- `scripts/produce.py` — scene-based renderer, Edge speech, word-timed captions, original synthesized score and FFmpeg assembly.
+- `scripts/blender_set.py` — editable procedural Blender environments.
+- `examples/`, `references/story-format.md` and bundled illustrated plates — starting points for new stories.
+- `reference/call-from-home/` — the detailed, story-specific painted-rig V6 reference source, timeline, artwork and finished audio mix. It demonstrates advanced pose warping, facial acting, contact, staging and sound. It is a fixed story and requires new artwork, landmarks and timing for a different story.
 
 After setup, preview the detailed reference on Windows
 
