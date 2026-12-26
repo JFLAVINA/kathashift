@@ -1,0 +1,368 @@
+[
+  {
+    "role": "M",
+    "text": "Anak, don't open the door.",
+    "start": 0.65,
+    "words": [
+      {
+        "word": "Anak",
+        "start": 0.754333,
+        "end": 1.270624
+      },
+      {
+        "word": "don't",
+        "start": 1.501625,
+        "end": 1.8277079999999999
+      },
+      {
+        "word": "open",
+        "start": 1.841291,
+        "end": 2.180957
+      },
+      {
+        "word": "the",
+        "start": 2.194583,
+        "end": 2.303291
+      },
+      {
+        "word": "door",
+        "start": 2.316833,
+        "end": 2.765208
+      }
+    ]
+  },
+  {
+    "role": "N",
+    "text": "You haven't seen your mother in eleven months. She's on the phone.",
+    "start": 3.05,
+    "words": [
+      {
+        "word": "You",
+        "start": 3.1520829999999997,
+        "end": 3.282291
+      },
+      {
+        "word": "haven't",
+        "start": 3.295333,
+        "end": 3.6208739999999997
+      },
+      {
+        "word": "seen",
+        "start": 3.6338749999999997,
+        "end": 3.894291
+      },
+      {
+        "word": "your",
+        "start": 3.907291,
+        "end": 4.050541
+      },
+      {
+        "word": "mother",
+        "start": 4.063541,
+        "end": 4.363041
+      },
+      {
+        "word": "in",
+        "start": 4.376041,
+        "end": 4.5062489999999995
+      },
+      {
+        "word": "eleven",
+        "start": 4.519291,
+        "end": 4.870874
+      },
+      {
+        "word": "months",
+        "start": 4.883875,
+        "end": 5.404707999999999
+      },
+      {
+        "word": "She's",
+        "start": 6.31825,
+        "end": 6.591708
+      },
+      {
+        "word": "on",
+        "start": 6.6047080000000005,
+        "end": 6.721916
+      },
+      {
+        "word": "the",
+        "start": 6.734916,
+        "end": 6.813041
+      },
+      {
+        "word": "phone",
+        "start": 6.826041,
+        "end": 7.320832
+      }
+    ]
+  },
+  {
+    "role": "M",
+    "text": "Anak? Open up. I'm home.",
+    "start": 8.35,
+    "words": [
+      {
+        "word": "Anak",
+        "start": 8.454333,
+        "end": 9.024999
+      },
+      {
+        "word": "Open",
+        "start": 9.966833,
+        "end": 10.333666
+      },
+      {
+        "word": "up",
+        "start": 10.347291,
+        "end": 10.714124
+      },
+      {
+        "word": "I'm",
+        "start": 11.651625,
+        "end": 11.869
+      },
+      {
+        "word": "home",
+        "start": 11.882624999999999,
+        "end": 12.371749999999999
+      }
+    ]
+  },
+  {
+    "role": "N",
+    "text": "Your flight leaves in six hours. Home is an ocean away.",
+    "start": 12.35,
+    "words": [
+      {
+        "word": "Your",
+        "start": 12.452083,
+        "end": 12.673458
+      },
+      {
+        "word": "flight",
+        "start": 12.686458,
+        "end": 13.064083
+      },
+      {
+        "word": "leaves",
+        "start": 13.077083,
+        "end": 13.480749
+      },
+      {
+        "word": "in",
+        "start": 13.49375,
+        "end": 13.637
+      },
+      {
+        "word": "six",
+        "start": 13.65,
+        "end": 13.9625
+      },
+      {
+        "word": "hours",
+        "start": 13.975541,
+        "end": 14.470331999999999
+      },
+      {
+        "word": "Home",
+        "start": 15.370833,
+        "end": 15.709374
+      },
+      {
+        "word": "is",
+        "start": 15.722415999999999,
+        "end": 15.826582
+      },
+      {
+        "word": "an",
+        "start": 15.839583,
+        "end": 15.956790999999999
+      },
+      {
+        "word": "ocean",
+        "start": 15.969791,
+        "end": 16.282291
+      },
+      {
+        "word": "away",
+        "start": 16.295333,
+        "end": 16.764083
+      }
+    ]
+  },
+  {
+    "role": "N",
+    "text": "You pull the phone away. The call ended twelve minutes ago.",
+    "start": 17.4,
+    "words": [
+      {
+        "word": "You",
+        "start": 17.502083,
+        "end": 17.645332999999997
+      },
+      {
+        "word": "pull",
+        "start": 17.658333,
+        "end": 17.853665999999997
+      },
+      {
+        "word": "the",
+        "start": 17.866666,
+        "end": 17.957832
+      },
+      {
+        "word": "phone",
+        "start": 17.970833,
+        "end": 18.257291
+      },
+      {
+        "word": "away",
+        "start": 18.270332999999997,
+        "end": 18.752124
+      },
+      {
+        "word": "The",
+        "start": 19.665625,
+        "end": 19.782833
+      },
+      {
+        "word": "call",
+        "start": 19.795833,
+        "end": 20.095333
+      },
+      {
+        "word": "ended",
+        "start": 20.108333,
+        "end": 20.381791
+      },
+      {
+        "word": "twelve",
+        "start": 20.394790999999998,
+        "end": 20.772416
+      },
+      {
+        "word": "minutes",
+        "start": 20.785415999999998,
+        "end": 21.097915999999998
+      },
+      {
+        "word": "ago",
+        "start": 21.110958,
+        "end": 21.475541
+      }
+    ]
+  },
+  {
+    "role": "N",
+    "text": "In the window, you see her standing behind you.",
+    "start": 24.1,
+    "words": [
+      {
+        "word": "In",
+        "start": 24.202083000000002,
+        "end": 24.358333000000002
+      },
+      {
+        "word": "the",
+        "start": 24.371375,
+        "end": 24.4495
+      },
+      {
+        "word": "window",
+        "start": 24.462500000000002,
+        "end": 24.905208000000002
+      },
+      {
+        "word": "you",
+        "start": 25.178666,
+        "end": 25.295874
+      },
+      {
+        "word": "see",
+        "start": 25.308875,
+        "end": 25.517208
+      },
+      {
+        "word": "her",
+        "start": 25.530208000000002,
+        "end": 25.712499
+      },
+      {
+        "word": "standing",
+        "start": 25.725541,
+        "end": 26.207332
+      },
+      {
+        "word": "behind",
+        "start": 26.220333,
+        "end": 26.663041
+      },
+      {
+        "word": "you",
+        "start": 26.676041,
+        "end": 26.975541
+      }
+    ]
+  },
+  {
+    "role": "N",
+    "text": "The door is still closed.",
+    "start": 29.7,
+    "words": [
+      {
+        "word": "The",
+        "start": 29.802083,
+        "end": 29.945332999999998
+      },
+      {
+        "word": "door",
+        "start": 29.958333,
+        "end": 30.179707999999998
+      },
+      {
+        "word": "is",
+        "start": 30.192708,
+        "end": 30.348958
+      },
+      {
+        "word": "still",
+        "start": 30.362,
+        "end": 30.6615
+      },
+      {
+        "word": "closed",
+        "start": 30.6745,
+        "end": 31.2865
+      }
+    ]
+  },
+  {
+    "role": "N",
+    "text": "Would you turn around?",
+    "start": 34.0,
+    "words": [
+      {
+        "word": "Would",
+        "start": 34.102083,
+        "end": 34.258333
+      },
+      {
+        "word": "you",
+        "start": 34.271375,
+        "end": 34.388583
+      },
+      {
+        "word": "turn",
+        "start": 34.401583,
+        "end": 34.661999
+      },
+      {
+        "word": "around",
+        "start": 34.675,
+        "end": 35.247916000000004
+      }
+    ]
+  }
+]
