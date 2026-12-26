@@ -1,0 +1,14 @@
+{
+  "title": "The Map That Led Home",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-4%",
+  "pitch": "-2Hz",
+  "music": true,
+  "scenes": [
+    {"setting": "coast", "plate": "coast.jpg", "effect": "mist", "gesture": "explain", "narration": "Imagine a coastal village where every boat knew the way home. Until one evening, the fog rolled in."},
+    {"setting": "room", "plate": "desk.jpg", "effect": "route", "gesture": "point", "narration": "A young mapmaker spread a chart across his desk. He traced a route around the reefs, then marked the harbor."},
+    {"setting": "coast", "plate": "ship.jpg", "gesture": "point", "narration": "Out at sea, a sailing ship followed the distant glow. The crew could barely see the shoreline."},
+    {"setting": "coast", "plate": "village.jpg", "effect": "lanterns", "gesture": "explain", "narration": "Back in the village, neighbors raised lanterns along the path. One by one, the lights stretched toward the water."},
+    {"setting": "coast", "plate": "coast.jpg", "framing": "harbor", "effect": "birds", "gesture": "explain", "narration": "By morning, the ship was safely anchored. The mapmaker kept his chart, but he remembered the lights most of all."}
+  ]
+}
