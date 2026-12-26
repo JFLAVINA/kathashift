@@ -22,3 +22,16 @@ Language defaults to English. For Filipino try `fil-PH-AngeloNeural` or `fil-PH-
 Optional scene effects include `mist`, `birds`, `route` and `lanterns`. The last two use screen coordinates designed for the bundled desk and village illustrations. Adjust their positions in `scripts/produce.py` for other artwork. See `examples/map-that-led-home.json` for a fictional example.
 
 Use `framing: "harbor"` for a closer view of the upper coastal scene with a presenter panel. Use `presenter: "panel"` to request a framed guide on any plate.
+
+## Scene-timed sound effects
+
+Optional top-level `foley` events use a zero-based scene index and seconds from the start of its spoken beat. Place each event at the visible contact and review the encoded result.
+
+```json
+"foley": [
+  {"scene": 0, "offset": 0.7, "kind": "knock", "gain": 0.12, "pan": 0.6},
+  {"scene": 1, "offset": 0.4, "kind": "handle", "gain": 0.08}
+]
+```
+
+Kinds are `footstep`, `knock`, `handle`, `cloth`, `rain` and `impact`. Rain also accepts a duration in seconds. Gain is linear from 0 to 1. Pan ranges from -1 for left to 1 for right. These are synthesized effects, so replace or supplement them with authorized recordings when a more realistic sound is needed.
