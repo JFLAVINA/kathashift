@@ -16,6 +16,7 @@ import wave
 import edge_tts
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
+from foley import make_foley
 
 ROOT = Path(__file__).resolve().parents[1]
 FF = imageio_ffmpeg.get_ffmpeg_exe()
@@ -50,7 +51,7 @@ def read_story(path):
 
 async def speak(text, story, dest):
     words = []
-    service = edge_tts.Communicate(text, story.get("voice", "en-US-AndrewNeural"),
+    service = edge_tts.Communicate(text, story.get("voice", "en-GB-RyanNeural"),
                                   rate=story.get("rate", "-4%"),
                                   pitch=story.get("pitch", "-2Hz"), boundary="WordBoundary")
     with dest.open("wb") as audio:
@@ -337,7 +338,26 @@ def main():
             code = proc.wait()
         if code: raise RuntimeError("Video encoding failed; see encode.log")
     audio = out / "audio"
-    if story.get("music", True):
+    if story.get("foley"):
+        make_foley(audio / "foley.wav", scenes, duration, story["foley"])
+    if story.get("foley"):
+        inputs = ["-i", silent, "-i", audio / "voice.wav"]
+        filters = ["[1:a]highpass=f=75,acompressor,loudnorm=I=-17:TP=-2:LRA=10[v]"]
+        labels = ["[v]"]
+        if story.get("music", True):
+            music(audio / "score.wav", duration)
+            inputs += ["-i", audio / "score.wav"]
+            filters.append("[2:a]volume=0.35[m]")
+            labels.append("[m]")
+        idx = 2 + int(story.get("music", True))
+        inputs += ["-i", audio / "foley.wav"]
+        labels.append("[fx]")
+        filters.append(f"[{idx}:a]anull[fx]")
+        filters.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0,alimiter=limit=0.85:level=0:latency=1[a]")
+        ff(*inputs, "-filter_complex", ";".join(filters), "-map", "0:v", "-map", "[a]",
+           "-c:v", "copy", "-c:a", "aac", "-ar", 48000, "-b:a", "192k", "-t", duration,
+           "-movflags", "+faststart", out / "final.mp4")
+    elif story.get("music", True):
         music(audio / "score.wav", duration)
         ff("-i", silent, "-i", audio / "voice.wav", "-i", audio / "score.wav",
            "-filter_complex", "[1:a]highpass=f=75,acompressor,loudnorm=I=-17:TP=-2:LRA=10[v];"
