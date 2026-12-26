@@ -1,0 +1,8 @@
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+outputs/
+*.mp4
+*.blend
+*.blend1
