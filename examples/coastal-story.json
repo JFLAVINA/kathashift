@@ -1,0 +1,11 @@
+{
+  "title": "A coastal trading town",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-4%",
+  "scenes": [
+    {"narration": "Imagine a town shaped by the sea.", "setting": "coast", "plate": "coast.jpg", "gesture": "point"},
+    {"narration": "Ships carried goods between communities.", "setting": "coast", "plate": "ship.jpg", "gesture": "explain"},
+    {"narration": "People met along the shore to trade.", "setting": "street", "plate": "village.jpg", "gesture": "point"}
+  ]
+}
