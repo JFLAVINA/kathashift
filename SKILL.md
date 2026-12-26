@@ -1,24 +1,21 @@
 ---
 name: kathashift
-description: Produce narrated, textured cinematic stickman documentaries and animated stories as vertical videos. Use when a user asks to make a story or explainer in this visual style, including historical, eerie, educational or fictional stories.
+description: Create cinematic 2.5D illustrated stickman stories and narrated documentaries with textured settings, articulated acting, music, sound effects and captions. Use when the user requests KathaShift or this animation style.
 ---
 
 # KathaShift
 
-Turn the user's story into a finished local video. Choose the visual setting and tone from the story. Keep the textured environment, articulated stickman presenter, motivated camera movement and clear captions. Do not add Eerie Archives branding, episode numbers, horror styling or a fixed intro unless requested.
+Read [the production workflow](references/production-workflow.md) and [the animation standard](references/animation-standard.md). Preserve the requested story, language and art direction. Archive doors, episode branding and horror effects belong only to stories that request them.
 
 ## Setup
 
-Read [README.md](README.md) for installation. On first use run `python setup.py` from this skill directory. It creates an isolated Python environment, installs dependencies and finds Blender. If Blender is missing, setup offers a local official portable download on supported Windows/Linux x64 systems. Explain the download size and request any platform-required permissions before downloading. On other systems use an installed Blender 4.2+ or set BLENDER_PATH. No API key is required. Edge TTS sends narration text to Microsoft over the network.
+Read [README.md](README.md). On first use run `python setup.py` in the skill directory. It creates an isolated environment, checks and unpacks bundled assets, installs dependencies and locates Blender. If missing, setup downloads official portable Blender on supported Windows/Linux x64 systems. Explain the download size and obtain any required platform permissions. Use `--no-download` to prevent downloading. On other platforms set BLENDER_PATH to an installed Blender 4.2 or later. Edge TTS sends narration text to Microsoft. No paid API key is configured.
 
-## Produce
+## Production
 
-1. Write a focused script and divide it into visual beats. For factual stories verify claims against reliable sources and include links in the project. Distinguish illustrations from documentary evidence.
-2. Create a new project folder outside the skill. Write a story JSON using [references/story-format.md](references/story-format.md). Choose appropriate sets, colors, camera moves and presenter gestures. Use painted plates from assets only when relevant; for other settings use Blender sets or user-authorized artwork. Add topic-specific props or extend the Blender scene script where needed.
-3. Run `.venv/Scripts/python.exe scripts/produce.py --story PATH --output FOLDER` on Windows, or `.venv/bin/python scripts/produce.py ...` on Unix. Use `--preview` first to inspect representative frames. The full run creates a vertical MP4, SRT, narration and source metadata. Do not overwrite an existing finished project.
-4. Inspect the preview and final video for scale, visible feet, expressive gestures, captions, audio clarity and smooth shot transitions. Correct weak shots and pronunciation. Render again into a new output folder. Music stays below speech.
-5. Return the video path and caption file. Publishing and scheduling require a separate explicit request.
-
-## Visual direction
-
-Keep the guide large enough to read, with a planted contact shadow and directed gaze. Alternate wide views, interactions and reactions. Show the action described by the narration. Use gentle camera motion, atmospheric light and textured surfaces. For objects such as boats, animate their motion in the set. Avoid repeatedly returning to the same frame. Use the supplied painted scenes only when they match the story.
+1. Write the story as visual beats. For factual stories verify claims and record sources.
+2. Create a new project folder. Use [the story format](references/story-format.md) for the general renderer. Choose relevant painted plates, authorized artwork or procedural Blender sets.
+3. For detailed cinematic work, adapt the painted rigs, landmarks and contact curves from `reference/call-from-home/`. The general JSON renderer has a simpler presenter and cannot reproduce the painted reference quality by itself.
+4. Use the requested voice. English defaults to Ryan Neural. For Tagalog try Angelo Neural or another available Filipino voice and review pronunciation. Create original music and synchronize effects to visible actions. Optional scene-relative foley is documented in the story format.
+5. Run the renderer using the isolated Python environment. Preview first, then render to a new output folder. Inspect the encoded video and audio for contact, proportions, gaze, movement, captions and sound levels. Fix visible issues.
+6. Return the video and captions. Publishing or scheduling requires a separate explicit request.
